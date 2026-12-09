@@ -4,6 +4,8 @@
 
 # eoqual-denoising
 
+📖 **Documentation en ligne : <https://eoqual.github.io/eoqual-denoising/>** — documents techniques, notes de version et référence de l'API.
+
 Collection de méthodes de débruitage d'images, pensée pour l'observation
 de la Terre, avec stabilisation de variance pour le bruit
 poisson-gaussien des images brutes de capteur. Voir **[référence technique](docs/technique/reference.md)**
